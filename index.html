@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <title>'t Goed tussen Beken</title>
+    <meta name="description" content="Gîte voor 4 personen in een vierkantshoeve in Sint-Goriks-Oudenhove (Zottegem), aan de Steenbergse bossen in de Vlaamse Ardennen.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="theme-color" content="#fbfaf4">
+    <meta property="og:title" content="'t Goed tussen Beken">
+    <meta property="og:description" content="Gîte voor 4 personen aan de Steenbergse bossen in de Vlaamse Ardennen.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VacationRental", "name": "'t Goed tussen Beken", "description": "Gîte voor 4 personen in een vierkantshoeve aan de Steenbergse bossen.", "address": {"@type": "PostalAddress", "postalCode": "9620", "addressLocality": "Sint-Goriks-Oudenhove", "addressRegion": "Oost-Vlaanderen", "addressCountry": "BE"}, "containsPlace": {"@type": "Accommodation", "occupancy": {"@type": "QuantitativeValue", "maxValue": 4}}, "sameAs": ["https://www.instagram.com/tgoedtussenbeken/", "https://airbnb.be/h/gtb"]}</script>
+
+    {{content-for "head"}}
+
+    <link integrity="" rel="stylesheet" href="/@embroider/virtual/vendor.css">
+    <link integrity="" rel="stylesheet" href="/@embroider/virtual/app.css">
+
+    {{content-for "head-footer"}}
+  </head>
+  <body>
+    {{content-for "body"}}
+    <noscript><p>'t Goed tussen Beken: gîte voor 4 personen in Sint-Goriks-Oudenhove. Zet JavaScript aan om de site te bekijken, of <a href="https://airbnb.be/h/gtb">boek via Airbnb</a>.</p></noscript>
+
+    <script src="/@embroider/virtual/vendor.js"></script>
+    <script type="module">
+      import Application from './app/app';
+      import environment from './app/config/environment';
+
+      Application.create(environment.APP);
+    </script>
+
+    {{content-for "body-footer"}}
+  </body>
+</html>
